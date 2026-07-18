@@ -1,0 +1,173 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   Global
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+
+    background:#0b1120;
+
+    background-image:
+    radial-gradient(circle at top left,#1e3a8a 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#0ea5e9 0%,transparent 35%);
+
+    min-height:100vh;
+
+    color:white;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+h1{
+
+    font-weight:700;
+
+    color:#38bdf8;
+
+    text-shadow:0 0 15px rgba(56,189,248,.7);
+
+}
+
+.lead{
+
+    color:#cbd5e1;
+
+}
+
+/* ===========================
+   Main Card
+=========================== */
+
+.card{
+
+    background:rgba(15,23,42,.80);
+
+    border:1px solid rgba(56,189,248,.30);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:20px;
+
+    color:white;
+
+    box-shadow:0 0 30px rgba(56,189,248,.15);
+
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+.form-control{
+
+    background:#111827;
+
+    color:white;
+
+    border:1px solid #334155;
+
+}
+
+.form-control:focus{
+
+    background:#111827;
+
+    color:white;
+
+    border-color:#38bdf8;
+
+    box-shadow:0 0 10px rgba(56,189,248,.5);
+
+}
+
+.form-label{
+
+    color:#cbd5e1;
+
+    font-weight:500;
+
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.btn-primary{
+
+    background:#0284c7;
+
+    border:none;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    background:#0ea5e9;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 20px rgba(14,165,233,.6);
+
+}
+
+/* ===========================
+   Prediction Card
+=========================== */
+
+.alert{
+
+    border-radius:18px;
+
+    border:none;
+
+    background:#0f172a;
+
+    color:white;
+
+    box-shadow:0 0 20px rgba(56,189,248,.25);
+
+}
+
+.alert h2{
+
+    font-weight:700;
+
+    color:#38bdf8;
+
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#38bdf8;
+
+    border-radius:20px;
+
+}
