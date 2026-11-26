@@ -196,19 +196,6 @@ The Flask application loads these files during startup and uses them for real-ti
 
 ---
 
-# Future Improvements
-
-* BERT-based phishing detection
-* LSTM implementation
-* Explainable AI (SHAP/LIME)
-* Email (.eml) file upload
-* URL reputation analysis
-* OCR for image-based phishing
-* Docker deployment
-* REST API
-* Cloud deployment (AWS/Azure)
-
----
 
 # Author
 
