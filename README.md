@@ -14,21 +14,6 @@ This project applies Machine Learning to classify emails based on their textual 
 
 ---
 
-# Features
-
-* Detects phishing and legitimate emails
-* Machine Learning-based classification
-* Natural Language Processing (NLP)
-* Automatic text preprocessing
-* TF-IDF feature extraction
-* Linear SVM classifier
-* Confidence score generation
-* Modern Flask web interface
-* Responsive Bootstrap UI
-* Cybersecurity-themed design
-
----
-
 # Dataset
 
 This project uses two publicly available datasets.
@@ -131,19 +116,6 @@ It demonstrated:
 
 Therefore, Linear SVM was selected as the final deployed model.
 
----
-
-# Model Deployment
-
-The trained model and TF-IDF vectorizer were saved using Joblib.
-
-```python
-joblib.dump(model, "models/phishing_detector_model.pkl")
-
-joblib.dump(vectorizer, "models/tfidf_vectorizer.pkl")
-```
-
-The Flask application loads these files during startup and uses them for real-time email prediction.
 
 ---
 
@@ -179,20 +151,6 @@ The Flask application loads these files during startup and uses them for real-ti
 ## Model Serialization
 
 * Joblib
-
----
-
-# How It Works
-
-1. User enters an email subject.
-2. User pastes the email body.
-3. The application cleans the text.
-4. TF-IDF converts the text into feature vectors.
-5. The trained Linear SVM model classifies the email.
-6. The application displays:
-
-   * Prediction
-   * Confidence Score
 
 ---
 
