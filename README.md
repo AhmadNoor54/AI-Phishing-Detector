@@ -1,8 +1,8 @@
-# 🛡️ AI Powered Phishing Detector
+# AI Powered Phishing Detector
 
 A Machine Learning-based cybersecurity project that detects phishing emails by analyzing their content using Natural Language Processing (NLP) and a Linear Support Vector Machine (Linear SVM).
 
-This project was developed to demonstrate the application of Artificial Intelligence and Machine Learning in cybersecurity for phishing email detection. The system analyzes the subject and body of an email, performs text preprocessing, extracts textual features using TF-IDF, and predicts whether the email is **Phishing** or **Legitimate** through a Flask-based web application.
+The system analyzes the subject and body of an email, performs text preprocessing, extracts textual features using TF-IDF, and predicts whether the email is **Phishing** or **Legitimate** through a Flask-based web application.
 
 ---
 
@@ -29,65 +29,6 @@ This project applies Machine Learning to classify emails based on their textual 
 
 ---
 
-# Project Architecture
-
-```text
-                    Email Subject + Body
-                             │
-                             ▼
-                    Text Preprocessing
-                             │
-                             ▼
-                  TF-IDF Vectorization
-                             │
-                             ▼
-                  Linear SVM Classification
-                             │
-                             ▼
-          Phishing / Legitimate Prediction
-                             │
-                             ▼
-                 Flask Web Application
-```
-
----
-
-# Project Structure
-
-```text
-AI-Phishing-Detector/
-│
-├── data/
-│   ├── Nazario.csv
-│   └── Enron.csv
-│
-├── models/
-│   ├── phishing_detector_model.pkl
-│   └── tfidf_vectorizer.pkl
-│
-├── notebook/
-│   └── phishing_detector.ipynb
-│
-├── static/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── script.js
-│
-├── templates/
-│   └── index.html
-│
-├── app.py
-├── requirements.txt
-└── README.md
-│
-├── LICENSE
-├── screenshots
-└── .gitignore
-```
-
----
-
 # Dataset
 
 This project uses two publicly available datasets.
@@ -97,20 +38,6 @@ This project uses two publicly available datasets.
 Purpose:
 
 * Phishing Emails
-
-Label:
-
-* Phishing = 1
-
-Columns:
-
-* sender
-* receiver
-* date
-* subject
-* body
-* urls
-* label
 
 Samples:
 
@@ -124,142 +51,9 @@ Purpose:
 
 * Legitimate (Ham) Emails
 
-Label:
-
-* Legitimate = 0
-
-Columns:
-
-* subject
-* body
-* label
-
 Samples:
 
 * 29,767 legitimate emails
-
----
-
-# Final Dataset
-
-After combining both datasets:
-
-| Class      |    Samples |
-| ---------- | ---------: |
-| Legitimate |     28,286 |
-| Phishing   |      1,521 |
-| **Total**  | **29,807** |
-
----
-
-# Data Preprocessing
-
-The following preprocessing steps were applied before training.
-
-## 1. Merge Datasets
-
-The phishing and legitimate datasets were merged into a single DataFrame.
-
----
-
-## 2. Text Combination
-
-The email subject and email body were combined into one text field.
-
-```python
-df["text"] = df["subject"] + " " + df["body"]
-```
-
----
-
-## 3. Text Cleaning
-
-The following cleaning operations were performed:
-
-* Convert text to lowercase
-* Remove HTML tags
-* Remove URLs
-* Remove email addresses
-* Remove numbers
-* Remove punctuation
-* Remove special characters
-* Remove extra spaces
-
----
-
-## 4. Stopword Removal
-
-English stopwords were removed using NLTK.
-
-Example:
-
-```
-the
-is
-are
-was
-were
-to
-of
-for
-and
-```
-
----
-
-## 5. Lemmatization
-
-Words were converted to their base form.
-
-Example:
-
-```
-running → run
-
-cars → car
-
-protecting → protect
-```
-
----
-
-# Feature Engineering
-
-The cleaned text was transformed into numerical vectors using TF-IDF.
-
-Configuration:
-
-```python
-TfidfVectorizer(
-    max_features=10000,
-    ngram_range=(1,2),
-    min_df=2,
-    max_df=0.95
-)
-```
-
-Settings:
-
-* Maximum Features: 10,000
-* Unigrams
-* Bigrams
-* Ignore extremely rare words
-* Ignore overly common words
-
----
-
-# Train-Test Split
-
-The dataset was divided into:
-
-* Training Data: 80%
-* Testing Data: 20%
-
-Random State:
-
-```python
-42
-```
 
 ---
 
@@ -385,60 +179,6 @@ The Flask application loads these files during startup and uses them for real-ti
 ## Model Serialization
 
 * Joblib
-
----
-
-# Installation
-
-Clone the repository.
-
-```bash
-git clone https://github.com/AhmadNoor54/AI-Phishing-Detector.git
-```
-
-Navigate to the project directory.
-
-```bash
-cd AI-Phishing-Detector
-```
-
-Create a virtual environment.
-
-```bash
-python -m venv venv
-```
-
-Activate the environment.
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Linux/macOS:
-
-```bash
-source venv/bin/activate
-```
-
-Install dependencies.
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the application.
-
-```bash
-python app.py
-```
-
-Open your browser.
-
-```
-http://127.0.0.1:5000
-```
 
 ---
 
