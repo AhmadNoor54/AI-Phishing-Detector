@@ -14,147 +14,16 @@ This project applies Machine Learning to classify emails based on their textual 
 
 ---
 
-# Dataset
 
-This project uses two publicly available datasets.
+## Model Performance Comparison
 
-## 1. Nazario Phishing Email Dataset
+| Model | Accuracy | Precision | Recall | F1 Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 98.93% | 83.90% | 97.70% | 90.27% | 98.34% |
+| Multinomial Naive Bayes | 98.37% | 82.24% | 86.84% | 84.48% | 92.92% |
+| Random Forest | 98.98% | 96.55% | 82.89% | 89.20% | 91.37% |
+| Linear Support Vector Machine | 99.61% | 96.37% | 96.05% | 96.21% | 97.93% |
 
-Purpose:
+### Selected Model
 
-* Phishing Emails
-
-Samples:
-
-* 1,565 phishing emails
-
----
-
-## 2. Enron Email Dataset
-
-Purpose:
-
-* Legitimate (Ham) Emails
-
-Samples:
-
-* 29,767 legitimate emails
-
----
-
-# Machine Learning Models
-
-Four machine learning algorithms were trained and evaluated.
-
-## Logistic Regression
-
-Accuracy: **98.93%**
-
-Precision: **83.90%**
-
-Recall: **97.70%**
-
-F1 Score: **90.27%**
-
-ROC-AUC: **98.34%**
-
----
-
-## Multinomial Naive Bayes
-
-Accuracy: **98.37%**
-
-Precision: **82.24%**
-
-Recall: **86.84%**
-
-F1 Score: **84.48%**
-
-ROC-AUC: **92.92%**
-
----
-
-## Random Forest
-
-Accuracy: **98.98%**
-
-Precision: **96.55%**
-
-Recall: **82.89%**
-
-F1 Score: **89.20%**
-
-ROC-AUC: **91.37%**
-
----
-
-## Linear Support Vector Machine (Selected Model)
-
-Accuracy: **99.61%**
-
-Precision: **96.37%**
-
-Recall: **96.05%**
-
-F1 Score: **96.21%**
-
-ROC-AUC: **97.93%**
-
----
-
-# Why Linear SVM?
-
-Among all evaluated models, the Linear SVM classifier achieved the highest overall performance while maintaining an excellent balance between Precision, Recall, and F1 Score.
-
-It demonstrated:
-
-* Highest Accuracy
-* Excellent Precision
-* Excellent Recall
-* High Generalization Performance
-* Fast Prediction Speed
-
-Therefore, Linear SVM was selected as the final deployed model.
-
-
----
-
-# Technologies Used
-
-## Programming
-
-* Python
-
-## Machine Learning
-
-* Scikit-learn
-* TF-IDF
-* Linear SVM
-
-## Data Processing
-
-* Pandas
-* NumPy
-* NLTK
-
-## Backend
-
-* Flask
-
-## Frontend
-
-* HTML5
-* CSS3
-* Bootstrap 5
-* JavaScript
-
-## Model Serialization
-
-* Joblib
-
----
-
-
-# Author
-
-**Ahmad Noor**
+Linear Support Vector Machine (SVM) achieved the highest accuracy of **99.61%** and F1 Score of **96.21%** among the evaluated models.
