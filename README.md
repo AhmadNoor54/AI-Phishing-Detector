@@ -4,15 +4,13 @@ A Machine Learning-based cybersecurity project that detects phishing emails by a
 
 The system analyzes the subject and body of an email, performs text preprocessing, extracts textual features using TF-IDF, and predicts whether the email is **Phishing** or **Legitimate** through a Flask-based web application.
 
----
+
 
 # Project Overview
 
 Phishing is one of the most common cyberattacks used to steal sensitive information such as usernames, passwords, banking credentials, and personal data. Traditional rule-based filters often fail to detect newly crafted phishing emails.
 
 This project applies Machine Learning to classify emails based on their textual content, allowing the system to recognize phishing attempts without relying solely on manually created rules.
-
----
 
 
 ## Model Performance Comparison
